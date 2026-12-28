@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharma Time — سياسة الخصوصية | Privacy Policy</title>
+  <meta name="description" content="Official Privacy Policy for Pharma Time — On-call pharmacies, doctors directory, and healthcare services in Algeria." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #047857;
+      --primary-light: #10B981;
+      --primary-soft: #ECFDF5;
+      --primary-border: #A7F3D0;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
+    }
+
+    html.dark {
+      --primary: #10B981;
+      --primary-light: #34D399;
+      --primary-soft: rgba(16, 185, 129, 0.12);
+      --primary-border: rgba(16, 185, 129, 0.28);
+      --bg: #020617;
+      --card: #0F172A;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --border: #1E293B;
+      --shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.75;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    html[dir="ltr"] body {
+      font-family: 'Inter', 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--card) 86%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      object-fit: contain;
+      box-shadow: 0 2px 8px rgba(4, 120, 87, 0.18);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 900;
+      font-size: 1.05rem;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn:hover { color: var(--text); }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(4, 120, 87, 0.28);
+    }
+
+    .theme-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.18s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #065F46 0%, #047857 52%, #0D9488 100%);
+      color: #FFFFFF;
+      padding: 46px 20px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before, .hero::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      pointer-events: none;
+    }
+
+    .hero::before { width: 260px; height: 260px; top: -80px; inset-inline-end: -60px; }
+    .hero::after { width: 180px; height: 180px; bottom: -70px; inset-inline-start: -40px; }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.6vw, 2.4rem);
+      font-weight: 900;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 18px;
+      font-size: 0.98rem;
+      opacity: 0.92;
+    }
+
+    .hero-meta {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      opacity: 0.9;
+    }
+
+    .hero-meta span {
+      background: rgba(0, 0, 0, 0.2);
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 920px;
+      margin: -28px auto 56px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* At a Glance Highlights */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hl-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .hl-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+    }
+
+    .hl-title {
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .hl-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Policy Sections */
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .section-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .section p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 10px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 10px 0;
+    }
+
+    .section li {
+      position: relative;
+      padding-inline-start: 20px;
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+
+    .section li::before {
+      content: '•';
+      position: absolute;
+      inset-inline-start: 4px;
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .section strong { color: var(--text); }
+
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .provider-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .provider-link:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .callout {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 14px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: opacity 0.18s ease;
+    }
+
+    .contact-btn:hover { opacity: 0.9; }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 36px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .section { padding: 18px 18px; }
+      .hero { padding: 34px 16px 46px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <img src="logo.png" alt="Pharma Time Logo" />
+        <div class="brand-text">
+          <span class="brand-name">Pharma Time</span>
+          <span class="brand-sub" id="brandSub">سياسة الخصوصية</span>
+        </div>
+      </a>
+
+      <div class="controls">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="ar">العربية</button>
+          <button type="button" class="lang-btn" data-lang="fr">Français</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" title="Toggle Dark Mode" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge" id="heroBadge">🛡️ شفافية كاملة لحماية خصوصيتك</div>
+      <h1 id="heroTitle">سياسة الخصوصية لتطبيق Pharma Time</h1>
+      <p id="heroDesc">نحترم خصوصيتك ونلتزم بالشفافية الكاملة حول كيفية عمل التطبيق والبيانات التقنية المحدودة المستخدمة لتقديم خدمة صيدليات المناوبة والدليل الصحي مجاناً.</p>
+      <div class="hero-meta">
+        <span id="metaEffective">تاريخ السريان: 28 ديسمبر 2026</span>
+        <span id="metaVersion">الإصدار: 3.0</span>
+        <span>com.chemsou00.dev.pharmatime</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="highlights" id="highlightsGrid"></div>
+    <div id="sectionsContainer"></div>
+  </main>
+
+  <footer>
+    <p id="footerText">© 2026 Pharma Time — طُوّر بواسطة Chems Eddine Abdelouahab</p>
+    <p style="margin-top: 6px;">
+      <a href="https://play.google.com/store/apps/details?id=com.chemsou00.dev.pharmatime" target="_blank" rel="noopener">Google Play</a>
+      &nbsp;•&nbsp;
+      <a href="https://github.com/chemsou00/Pharma-Time" target="_blank" rel="noopener">GitHub</a>
+      &nbsp;•&nbsp;
+      <a href="mailto:souchem00@gmail.com">souchem00@gmail.com</a>
+    </p>
+  </footer>
+
+  <script>
+    const CONTENT = {
+      ar: {
+        dir: 'rtl',
+        brandSub: 'سياسة الخصوصية',
+        heroBadge: '🛡️ شفافية كاملة لحماية خصوصيتك',
+        heroTitle: 'سياسة الخصوصية لتطبيق Pharma Time',
+        heroDesc: 'نحترم خصوصيتك ونلتزم بالشفافية الكاملة حول كيفية عمل تطبيق Pharma Time والبيانات التقنية المحدودة المستخدمة لتقديم خدمة صيدليات المناوبة والدليل الصحي مجاناً.',
+        metaEffective: 'آخر تحديث: 28 ديسمبر 2026',
+        metaVersion: 'الإصدار: 3.0',
+        footerText: '© 2026 Pharma Time — طُوّر بواسطة Chems Eddine Abdelouahab (chemsou00)',
+        highlights: [
+          { icon: '🔓', title: 'بدون حساب للمواطنين', desc: 'لا يتطلب التطبيق تسجيل دخول أو إنشاء حساب لتصفح الصيدليات والأطباء.' },
+          { icon: '🚫', title: 'لا نبيع بياناتك أبداً', desc: 'لا يتم بيع أو تأجير أي بيانات شخصية أو طبية لأي جهة خارجية.' },
+          { icon: '📡', title: 'يعمل بدون إنترنت', desc: 'يُحفظ جدول المناوبات والدليل محلياً على جهازك ليعمل حتى دون اتصال.' },
+          { icon: '🔔', title: 'إشعارات اختيارية', desc: 'يمكنك تفعيل أو إيقاف تنبيهات المناوبات والإعلانات في أي وقت.' },
+        ],
+        sections: [
+          {
+            title: 'مقدمة ونطاق السياسة',
+            paragraphs: [
+              'تم تطوير تطبيق <strong>Pharma Time</strong> (تطبيق أندرويد المجاني) بواسطة <strong>Chems Eddine Abdelouahab (chemsou00)</strong> لمساعدة المواطنين على معرفة صيدليات المناوبة اليومية والشهرية، دليل الأطباء، الجمعيات الخيرية، وأرقام الطوارئ في بلدياتهم.',
+              'توضح هذه السياسة بوضوح ما هي البيانات التي يتم جمعها أو تخزينها محلياً عند استخدامك للتطبيق أو لوحة التحكم الإدارية، وكيفية استخدامها وحمايتها بما يتوافق مع سياسات Google Play.'
+            ]
+          },
+          {
+            title: 'البيانات التي نجمعها (والبيانات التي لا نجمعها)',
+            paragraphs: ['<strong>أولاً — مستخدمو تطبيق الهاتف (المواطنون):</strong>'],
+            bullets: [
+              '<strong>لا نطلب إنشاء حساب:</strong> يمكنك استخدام جميع ميزات التطبيق دون تقديم بريد إلكتروني أو رقم هاتف أو كلمة مرور.',
+              '<strong>لا نتتبع موقعك الجغرافي (GPS):</strong> لا يجمع التطبيق إحداثيات موقعك الجغرافي في الخلفية؛ أنت تختار بلديتك يدوياً من القائمة فقط.',
+              '<strong>التخزين المحلي على جهازك:</strong> يحفظ التطبيق محلياً (عبر SharedPreferences) اختيار البلدية، لغة التطبيق، الوضع الداكن/الفاتح، ونسخة مخبأة (Offline Cache) من جداول المناوبات ودليل الصيدليات والأطباء لتعمل بدون إنترنت.',
+              '<strong>رسائل الدعم الفني (اختياري):</strong> عند إرسالك رسالة دعم أو تبليغ عن خطأ في المناوبة، يتم حفظ نص الرسالة والاسم الذي تكتبه اختيارياً والبلدية المختارة لمعالجة طلبك.',
+              '<strong>الإشعارات الفورية (FCM Topics):</strong> يشترك التطبيق تلقائياً وبشكل مجهول في قنوات إشعارات عامة حسب البلدية والولاية المختارة (مثل تنبيهات نشر جدول الشهر). يمكنك إيقاف الإشعارات في أي وقت من إعدادات الهاتف.',
+              '<strong>بيانات الأعطال والأداء:</strong> نستخدم Firebase Crashlytics وFirebase Analytics لجمع تقارير أعطال مجهولة الهوية وإحصائيات استخدام عامة لتحسين استقرار التطبيق وسرعته.'
+            ],
+            callout: '<strong>ثانياً — مشرفو البلديات (لوحة التحكم الإدارية فقط):</strong> يُطلب من المشرفين المعتمدين تسجيل الدخول بالبريد الإلكتروني والاسم ورقم الهاتف لإدارة جداول المناوبات والصيدليات، مع تسجيل سجل نشاطات (Audit Log) لضمان أمان ودقة البيانات.'
+          },
+          {
+            title: 'خدمات الطرف الثالث',
+            paragraphs: ['يعتمد التطبيق على خدمات موثوقة ومشفرة لتشغيل قواعد البيانات والإشعارات ورصد الأعطال. لكل مزوّد سياسة خصوصية خاصة به:'],
+            providers: [
+              { name: 'Google Play Services', url: 'https://policies.google.com/privacy' },
+              { name: 'Firebase (Analytics, Crashlytics & Messaging)', url: 'https://firebase.google.com/support/privacy' },
+              { name: 'Supabase (Database & Storage)', url: 'https://supabase.com/privacy' }
+            ]
+          },
+          {
+            title: 'الأذونات التي يستخدمها التطبيق',
+            bullets: [
+              '<strong>الإنترنت وحالة الشبكة:</strong> لمزامنة جداول المناوبات والأخبار ومعرفة توفر الاتصال للعمل دون إنترنت.',
+              '<strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإرسال تنبيهات المناوبات اليومية والإعلانات الصحية المهمة (إذن اختياري).',
+              '<strong>تشغيل الروابط والمكالمات:</strong> عند الضغط على رقم هاتف أو رابط خريطة Google Maps أو مشاركة ملف PDF، يتم فتح التطبيق المختص على جهازك بإذنك المباشر.'
+            ]
+          },
+          {
+            title: 'أمان البيانات والاحتفاظ بها وحذفها',
+            paragraphs: [
+              'تتم جميع الاتصالات بين التطبيق والخوادم عبر اتصال مشفّر بالكامل (HTTPS / TLS)، مع تطبيق قواعد حماية صارمة (Row Level Security) على قواعد البيانات.',
+              'يمكنك حذف جميع البيانات المخزنة محلياً في أي وقت عبر مسح بيانات التطبيق من إعدادات الهاتف أو إلغاء تثبيته. كما يمكنك طلب حذف أي رسالة دعم أرسلتها أو حذف حساب مشرف بالكامل عبر التواصل معنا على البريد الإلكتروني أدناه، وسنستجيب لطلبك خلال مدة أقصاها 7 أيام.'
+            ]
+          },
+          {
+            title: 'إخلاء المسؤولية الطبية والروابط الخارجية',
+            paragraphs: [
+              'يُقدّم تطبيق <strong>Pharma Time</strong> معلومات إرشادية حول الصيدليات المناوبة، الأطباء، وأرقام الطوارئ بهدف تسهيل الوصول للخدمات الصحية، ولا يُعد بأي حال من الأحوال بديلاً عن الاستشارة الطبية المتخصصة أو التشخيص الطبي.',
+              'قد يحتوي التطبيق على روابط لمواقع خارجية (مثل Google Maps أو صفحات إعلانية). لسنا مسؤولين عن محتوى أو سياسات الخصوصية لتلك المواقع الخارجية.'
+            ]
+          },
+          {
+            title: 'خصوصية الأطفال',
+            paragraphs: [
+              'التطبيق موجه للجمهور العام ولا يجمع عن قصد أي بيانات شخصية من الأطفال دون سن 13 عاماً. إذا كنت ولي أمر وتعتقد أن طفلك أرسل معلومات شخصية عبر نموذج الدعم، يرجى التواصل معنا لحذفها فوراً.'
+            ]
+          },
+          {
+            title: 'التحديثات على سياسة الخصوصية',
+            paragraphs: [
+              'قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتواكب الميزات الجديدة أو المتطلبات القانونية. سيتم نشر أي تعديل في هذه الصفحة مع تحديث تاريخ السريان في الأعلى.'
+            ]
+          },
+          {
+            title: 'التواصل معنا',
+            paragraphs: ['لأي استفسار حول الخصوصية، أو لطلب حذف بياناتك، يمكنك التواصل مع مطور التطبيق مباشرة:'],
+            contact: {
+              label: 'البريد الإلكتروني الرسمي للدعم والخصوصية',
+              btn: 'إرسال بريد إلكتروني'
+            }
+          }
+        ]
+      },
+
+      fr: {
+        dir: 'ltr',
+        brandSub: 'Politique de confidentialité',
+        heroBadge: '🛡️ Transparence totale pour votre vie privée',
+        heroTitle: 'Politique de confidentialité — Pharma Time',
+        heroDesc: 'Nous respectons votre vie privée et nous engageons à une transparence totale concernant le fonctionnement de Pharma Time et les données techniques minimales utilisées pour offrir ce service gratuitement.',
+        metaEffective: 'Dernière mise à jour : 28 décembre 2026',
+        metaVersion: 'Version : 3.0',
+        footerText: '© 2026 Pharma Time — Développé par Chems Eddine Abdelouahab (chemsou00)',
+        highlights: [
+          { icon: '🔓', title: 'Sans compte requis', desc: 'Aucune inscription ni connexion n’est requise pour consulter les pharmacies et médecins.' },
+          { icon: '🚫', title: 'Zéro vente de données', desc: 'Aucune donnée personnelle ou médicale n’est vendue ni partagée à des fins commerciales.' },
+          { icon: '📡', title: 'Mode hors-ligne', desc: 'Les plannings et annuaires sont mis en cache localement sur votre appareil.' },
+          { icon: '🔔', title: 'Notifications libres', desc: 'Vous pouvez activer ou désactiver les notifications à tout moment.' },
+        ],
+        sections: [
+          {
+            title: 'Introduction et champ d’application',
+            paragraphs: [
+              'L’application mobile gratuite <strong>Pharma Time</strong> est développée par <strong>Chems Eddine Abdelouahab (chemsou00)</strong> afin d’aider les citoyens à trouver les pharmacies de garde, les médecins, les associations caritatives et les numéros d’urgence de leur commune.',
+              'Cette politique explique de manière transparente quelles données sont collectées ou stockées localement lors de l’utilisation de l’application ou du tableau de bord administrateur, conformément aux règles de Google Play.'
+            ]
+          },
+          {
+            title: 'Données collectées (et données NON collectées)',
+            paragraphs: ['<strong>1. Utilisateurs de l’application mobile (Citoyens) :</strong>'],
+            bullets: [
+              '<strong>Aucun compte requis :</strong> Vous accédez à toutes les fonctionnalités sans fournir d’e-mail, de numéro de téléphone ni de mot de passe.',
+              '<strong>Aucun suivi GPS :</strong> L’application ne collecte ni ne suit votre localisation GPS ; vous choisissez simplement votre commune manuellement.',
+              '<strong>Stockage local sur l’appareil :</strong> L’application enregistre localement (via SharedPreferences) la commune choisie, la langue, le thème clair/sombre et le cache hors-ligne des plannings et annuaires.',
+              '<strong>Messages de support (facultatif) :</strong> Si vous envoyez un signalement ou une suggestion via le formulaire de support, le texte du message, le nom facultatif et la commune associée sont enregistrés pour traiter votre demande.',
+              '<strong>Notifications Push (Topics FCM) :</strong> L’application s’abonne anonymement aux canaux de votre commune/wilaya pour vous avertir des nouveaux plannings de garde. Vous pouvez désactiver ces notifications dans les paramètres de votre téléphone.',
+              '<strong>Rapports de plantage et performances :</strong> Nous utilisons Firebase Crashlytics et Firebase Analytics pour recueillir des diagnostics anonymes afin d’améliorer la stabilité de l’application.'
+            ],
+            callout: '<strong>2. Administrateurs de communes (Tableau de bord uniquement) :</strong> Les administrateurs autorisés se connectent avec leur e-mail, nom complet et téléphone facultatif afin de gérer les plannings, avec journalisation d’audit pour la sécurité.'
+          },
+          {
+            title: 'Services tiers utilisés',
+            paragraphs: ['L’application s’appuie sur des prestataires sécurisés disposant de leurs propres politiques de confidentialité :'],
+            providers: [
+              { name: 'Google Play Services', url: 'https://policies.google.com/privacy' },
+              { name: 'Firebase (Analytics, Crashlytics & Messaging)', url: 'https://firebase.google.com/support/privacy' },
+              { name: 'Supabase (Base de données & Stockage)', url: 'https://supabase.com/privacy' }
+            ]
+          },
+          {
+            title: 'Autorisations de l’appareil',
+            bullets: [
+              '<strong>Accès Internet & état du réseau :</strong> Pour synchroniser les gardes et actualités et basculer automatiquement en mode hors-ligne.',
+              '<strong>Notifications (POST_NOTIFICATIONS) :</strong> Autorisation facultative pour recevoir les alertes de garde et annonces locales.',
+              '<strong>Appels et liens externes :</strong> L’ouverture de Google Maps, du composeur téléphonique ou le partage de PDF ne se fait que sur votre action explicite.'
+            ]
+          },
+          {
+            title: 'Sécurité, conservation et suppression des données',
+            paragraphs: [
+              'Toutes les communications entre l’application et les serveurs sont chiffrées via HTTPS/TLS, et la base de données est protégée par des politiques strictes de contrôle d’accès (Row Level Security).',
+              'Vous pouvez effacer les données locales à tout moment depuis les paramètres de votre appareil. Pour demander la suppression d’un message de support ou d’un compte administrateur, contactez-nous par e-mail ; votre demande sera traitée sous 7 jours maximum.'
+            ]
+          },
+          {
+            title: 'Avertissement médical et liens externes',
+            paragraphs: [
+              '<strong>Pharma Time</strong> est un annuaire informatif des pharmacies de garde, médecins et numéros d’urgence. Il ne remplace en aucun cas un avis médical professionnel ni une consultation.',
+              'L’application peut contenir des liens vers des sites externes (Google Maps, annonces). Nous ne sommes pas responsables de leurs contenus ni de leurs pratiques de confidentialité.'
+            ]
+          },
+          {
+            title: 'Confidentialité des enfants',
+            paragraphs: [
+              'Ce service ne s’adresse pas spécifiquement aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée personnelle les concernant. Si un parent pense qu’un enfant a soumis des informations via le support, contactez-nous pour suppression immédiate.'
+            ]
+          },
+          {
+            title: 'Modifications de cette politique',
+            paragraphs: [
+              'Nous pouvons mettre à jour cette politique de confidentialité périodiquement. Toute modification sera publiée sur cette page avec une date de mise à jour actualisée.'
+            ]
+          },
+          {
+            title: 'Nous contacter',
+            paragraphs: ['Pour toute question relative à la confidentialité ou demande de suppression de données, contactez le développeur :'],
+            contact: {
+              label: 'E-mail officiel de support et confidentialité',
+              btn: 'Envoyer un e-mail'
+            }
+          }
+        ]
+      },
+
+      en: {
+        dir: 'ltr',
+        brandSub: 'Privacy Policy',
+        heroBadge: '🛡️ Full Transparency for Your Privacy',
+        heroTitle: 'Privacy Policy — Pharma Time',
+        heroDesc: 'We respect your privacy and are committed to complete transparency regarding how Pharma Time works and the minimal technical data used to provide on-call pharmacy schedules and healthcare directories for free.',
+        metaEffective: 'Last updated: December 28, 2026',
+        metaVersion: 'Version: 3.0',
+        footerText: '© 2026 Pharma Time — Developed by Chems Eddine Abdelouahab (chemsou00)',
+        highlights: [
+          { icon: '🔓', title: 'No Account Required', desc: 'Citizens can browse all pharmacies, schedules, and doctors without signing up.' },
+          { icon: '🚫', title: 'Never Sold', desc: 'We never sell, rent, or trade personal or health data to third parties.' },
+          { icon: '📡', title: 'Offline-First Cache', desc: 'Schedules and directories are cached locally on your device for offline use.' },
+          { icon: '🔔', title: 'Optional Alerts', desc: 'Enable or disable on-call shift notifications anytime in device settings.' },
+        ],
+        sections: [
+          {
+            title: 'Introduction & Scope',
+            paragraphs: [
+              '<strong>Pharma Time</strong> is a free mobile application developed by <strong>Chems Eddine Abdelouahab (chemsou00)</strong> to help citizens find daily and monthly on-call pharmacies, doctors, local charities, and emergency contacts in their municipality.',
+              'This Privacy Policy clearly describes what data is collected or stored locally when using the Pharma Time mobile app or Admin Dashboard, in compliance with Google Play Developer Policies.'
+            ]
+          },
+          {
+            title: 'Information We Collect (and What We Do NOT Collect)',
+            paragraphs: ['<strong>1. Mobile App Users (Citizens):</strong>'],
+            bullets: [
+              '<strong>No Account Required:</strong> You can use all app features without creating an account or providing an email, phone number, or password.',
+              '<strong>No GPS Location Tracking:</strong> The app does not collect or track your GPS coordinates; you manually select your municipality from the list.',
+              '<strong>Local On-Device Storage:</strong> The app stores your selected municipality, language, theme preference, and an offline cache of schedules and directories locally via SharedPreferences.',
+              '<strong>Support Messages (Optional):</strong> If you voluntarily submit a support message or report a shift error, the message text, optional name, and selected municipality are stored solely to address your request.',
+              '<strong>Push Notifications (FCM Topics):</strong> The app subscribes anonymously to municipality/province notification topics (e.g., new monthly schedule alerts). You may opt out anytime in your device settings.',
+              '<strong>Crash & Performance Diagnostics:</strong> We use Firebase Crashlytics and Firebase Analytics to collect anonymous crash logs and aggregated usage metrics to improve app stability.'
+            ],
+            callout: '<strong>2. Authorized City Administrators (Admin Dashboard Only):</strong> Approved administrators sign in with their email, full name, and optional phone number to manage pharmacy schedules and directories, with audit logging for security and accountability.'
+          },
+          {
+            title: 'Third-Party Services',
+            paragraphs: ['Pharma Time relies on trusted cloud providers that maintain their own privacy policies:'],
+            providers: [
+              { name: 'Google Play Services', url: 'https://policies.google.com/privacy' },
+              { name: 'Firebase (Analytics, Crashlytics & Messaging)', url: 'https://firebase.google.com/support/privacy' },
+              { name: 'Supabase (Database & Storage)', url: 'https://supabase.com/privacy' }
+            ]
+          },
+          {
+            title: 'Device Permissions',
+            bullets: [
+              '<strong>Internet & Network State:</strong> Used to sync schedules and detect connectivity for offline-first behavior.',
+              '<strong>Notifications (POST_NOTIFICATIONS):</strong> Optional permission to deliver on-call pharmacy reminders and public alerts.',
+              '<strong>External Intents (Maps, Calls, PDF Share):</strong> Launching Google Maps, the phone dialer, or sharing PDF schedules occurs only when initiated by you.'
+            ]
+          },
+          {
+            title: 'Data Security, Retention & Deletion',
+            paragraphs: [
+              'All network communication between the app and servers is encrypted in transit via HTTPS/TLS, and backend tables are secured with strict Row Level Security (RLS) policies.',
+              'You can clear all locally stored data at any time via your device’s app settings or by uninstalling the app. To request deletion of any submitted support message or administrator account, contact us via email below and we will fulfill your request within 7 days.'
+            ]
+          },
+          {
+            title: 'Medical Disclaimer & External Links',
+            paragraphs: [
+              '<strong>Pharma Time</strong> provides informational schedules and healthcare directory listings for convenience only and is not a substitute for professional medical advice, diagnosis, or treatment.',
+              'The app may contain links to third-party websites (such as Google Maps or external announcements). We are not responsible for the content or privacy practices of external sites.'
+            ]
+          },
+          {
+            title: 'Children’s Privacy',
+            paragraphs: [
+              'This service is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child submitted personal information via the support form, please contact us for immediate deletion.'
+            ]
+          },
+          {
+            title: 'Changes to This Privacy Policy',
+            paragraphs: [
+              'We may update this Privacy Policy from time to time to reflect new features or legal requirements. Any changes will be posted on this page with an updated effective date.'
+            ]
+          },
+          {
+            title: 'Contact Us',
+            paragraphs: ['If you have any questions about this Privacy Policy or wish to request data deletion, please contact the developer:'],
+            contact: {
+              label: 'Official Privacy & Support Email',
+              btn: 'Send Email'
+            }
+          }
+        ]
+      }
+    };
+
+    function renderLang(lang) {
+      const data = CONTENT[lang] || CONTENT.ar;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = data.dir;
+
+      document.getElementById('brandSub').textContent = data.brandSub;
+      document.getElementById('heroBadge').textContent = data.heroBadge;
+      document.getElementById('heroTitle').textContent = data.heroTitle;
+      document.getElementById('heroDesc').textContent = data.heroDesc;
+      document.getElementById('metaEffective').textContent = data.metaEffective;
+      document.getElementById('metaVersion').textContent = data.metaVersion;
+      document.getElementById('footerText').textContent = data.footerText;
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      const hlGrid = document.getElementById('highlightsGrid');
+      hlGrid.innerHTML = data.highlights
+        .map(
+          (h) => `
+          <div class="hl-card">
+            <div class="hl-icon">${h.icon}</div>
+            <div class="hl-title">${h.title}</div>
+            <div class="hl-desc">${h.desc}</div>
+          </div>`
+        )
+        .join('');
+
+      const container = document.getElementById('sectionsContainer');
+      container.innerHTML = data.sections
+        .map((sec, i) => {
+          let html = `
+            <section class="section">
+              <div class="section-head">
+                <span class="section-num">${i + 1}</span>
+                <h2>${sec.title}</h2>
+              </div>`;
+
+          if (sec.paragraphs) {
+            html += sec.paragraphs.map((p) => `<p>${p}</p>`).join('');
+          }
+          if (sec.bullets) {
+            html += `<ul>${sec.bullets.map((b) => `<li>${b}</li>`).join('')}</ul>`;
+          }
+          if (sec.callout) {
+            html += `<div class="callout">${sec.callout}</div>`;
+          }
+          if (sec.providers) {
+            html += `<div class="provider-grid">${sec.providers
+              .map(
+                (p) =>
+                  `<a class="provider-link" href="${p.url}" target="_blank" rel="noopener">
+                    <span>${p.name}</span>
+                    <span>↗</span>
+                  </a>`
+              )
+              .join('')}</div>`;
+          }
+          if (sec.contact) {
+            html += `
+              <div class="contact-box">
+                <div>
+                  <div style="font-size:0.78rem;color:var(--muted);font-weight:600;">${sec.contact.label}</div>
+                  <div style="font-size:0.98rem;font-weight:800;direction:ltr;text-align:start;">souchem00@gmail.com</div>
+                </div>
+                <a class="contact-btn" href="mailto:souchem00@gmail.com?subject=Pharma%20Time%20Privacy%20Inquiry">
+                  ✉️ ${sec.contact.btn}
+                </a>
+              </div>`;
+          }
+          html += `</section>`;
+          return html;
+        })
+        .join('');
+
+      try { localStorage.setItem('pharma_privacy_lang', lang); } catch {}
+    }
+
+    // Language init: ?lang=fr|en|ar -> localStorage -> ar
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    let initialLang = 'ar';
+    if (urlLang && CONTENT[urlLang]) {
+      initialLang = urlLang;
+    } else {
+      try {
+        const saved = localStorage.getItem('pharma_privacy_lang');
+        if (saved && CONTENT[saved]) initialLang = saved;
+      } catch {}
+    }
+    renderLang(initialLang);
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => renderLang(btn.dataset.lang));
+    });
+
+    // Dark mode toggle
+    const themeBtn = document.getElementById('themeToggle');
+    const applyTheme = (dark) => {
+      document.documentElement.classList.toggle('dark', dark);
+      themeBtn.textContent = dark ? '☀️' : '🌙';
+      try { localStorage.setItem('pharma_privacy_theme', dark ? 'dark' : 'light'); } catch {}
+    };
+
+    let initDark = false;
+    try {
+      const savedTheme = localStorage.getItem('pharma_privacy_theme');
+      if (savedTheme) initDark = savedTheme === 'dark';
+      else initDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    } catch {}
+    applyTheme(initDark);
+
+    themeBtn.addEventListener('click', () => {
+      applyTheme(!document.documentElement.classList.contains('dark'));
+    });
+  </script>
+</body>
+</html>

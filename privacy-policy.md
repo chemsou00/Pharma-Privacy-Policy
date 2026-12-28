@@ -30,7 +30,7 @@
 ## 4. Data Security, Retention & Deletion
 - All network traffic is encrypted via HTTPS/TLS, and backend tables are protected by Row Level Security (RLS).
 - Local cached data can be cleared anytime from your device settings or by uninstalling the app.
-- To request deletion of any submitted support message or administrator account, email **souchem00@gmail.com** and we will fulfill your request within 7 days.
+- To request deletion of any submitted support message or administrator account, email **startupdimension@gmail.com** and we will fulfill your request within 7 days.
 
 ## 5. Medical Disclaimer
 Pharma Time is an informational directory and is not a substitute for professional medical advice, diagnosis, or treatment.
@@ -39,4 +39,4 @@ Pharma Time is an informational directory and is not a substitute for profession
 This service does not knowingly collect personal information from children under 13 years of age.
 
 ## 7. Contact Us
-For any privacy questions or data deletion requests, contact: **souchem00@gmail.com**
+For any privacy questions or data deletion requests, contact: **startupdimension@gmail.com**
